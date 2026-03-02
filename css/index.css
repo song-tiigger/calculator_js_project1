@@ -76,26 +76,71 @@ h1 + div > img {
     width: 32%;
     padding: 20px;
     border: 1px solid #333;
-    text-align: right;
     border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
-#order_list_box div {
-    position: absolute;
-    top: 20px; left: 20px;
+#order_list {
+    flex: 1;
+    overflow-y: auto;
+    max-height: 280px;
+}
+
+#order_list p {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 6px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.order-name {
+    flex: 1;
+    text-align: left;
     font-weight: 600;
 }
 
-#order_list_box p {
-    padding: 14px 10px;
-    border-bottom: 1px solid #ddd;
-    background-color: red;
+.order-count {
+    min-width: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.order-price {
+    min-width: 70px;
+    text-align: right;
+    color: #d44000;
+    font-weight: 600;
+}
+
+.qty-btn {
+    width: 24px;
+    height: 24px;
+    border: 1px solid #b85b2d;
+    border-radius: 50%;
+    background: none;
+    color: #b85b2d;
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+}
+
+.qty-btn:hover {
+    background-color: #b85b2d;
+    color: #fff;
 }
 
 #order_list_box #total_price_box {
-    position: absolute;
-    top: 120px;
-    background-color: pink;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    border-top: 2px solid #333;
+    padding-top: 10px;
+    font-weight: 600;
 }
 
 #order_list_box #total_price_box #total_price {
